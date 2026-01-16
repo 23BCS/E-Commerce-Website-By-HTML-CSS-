@@ -1,0 +1,121 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+}
+
+header{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    padding:15px;
+    background:#111;
+    color:white;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+nav a{
+    display:inline-block;
+    margin:0 12px;
+    color:white;
+    text-decoration:none;
+}
+
+.hero{
+    display:block;
+    height:300px;
+    background-image:url("./photo-1523275335684-37898b6baf30.jpg");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding-top:80px;
+}
+
+.hero h1{
+    font-size:36px;
+}
+
+.products{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+.card{
+    position:relative;
+    border:1px solid #ccc;
+    padding:15px;
+    background:white;
+}
+
+.card img{
+    width:100%;
+    height:150px;
+    background:#ddd;
+}
+
+.badge{
+    position:absolute;
+    top:10px;
+    right:10px;
+    background:red;
+    color:white;
+    padding:5px 8px;
+    font-size:12px;
+}
+
+.price{
+    display:inline;
+    font-weight:bold;
+}
+
+.card button{
+    display:block;
+    margin-top:10px;
+    width:100%;
+    padding:10px;
+    background:black;
+    color:white;
+    border:none;
+}
+
+.cart{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:black;
+    color:white;
+    padding:15px;
+    border-radius:50%;
+}
+
+footer{
+    display:flex;
+    justify-content: space-around;
+    background:#111;
+    color:white;
+    padding:30px 10px;
+}
+
+.footer-box{
+    display:block;
+}
+
+.footer-box h3{
+    margin-bottom:10px;
+}
+
+.footer-box a{
+    display:block;
+    color:#ccc;
+    text-decoration:none;
+    margin:5px 0;
+}
